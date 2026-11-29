@@ -4110,7 +4110,7 @@
       "contras": [
         "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
       ],
-      "tendencia": true,
+      "tendencia": false,
       "tendenciaDesde": "2026-11-15T15:44:55.154Z",
       "origen": "radar-auto"
     },
@@ -4133,7 +4133,7 @@
       "contras": [
         "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
       ],
-      "tendencia": true,
+      "tendencia": false,
       "tendenciaDesde": "2026-11-15T15:44:55.154Z",
       "origen": "radar-auto"
     },
@@ -4411,6 +4411,29 @@
       ],
       "tendencia": true,
       "tendenciaDesde": "2026-11-27T18:20:08.836Z",
+      "origen": "radar-auto"
+    },
+    {
+      "id": "nueva-herramienta-de-medicion-de-regla-triangular-de-7-pulga",
+      "categoria": "medicion",
+      "titulo": "Nueva herramienta de medición de regla triangular de 7 pulgadas herramientas de carpintero de aleación de aluminio regla de ángulo métrico de pulgadas herramientas de carpintería cuadradas de velocidad",
+      "precio": "2.85 €",
+      "precioAntes": "3.34 €",
+      "valoracion": 4.9,
+      "ventas": 35,
+      "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Sbba4921110ef4896bf6699f66d302e45S.jpg",
+      "urlProducto": "https://es.aliexpress.com/item/1005009824753375.html?pdp_npi=6%40dis%21EUR%213.34%212.85%21%21%2123.85%2120.35%21%402151fca717959717860048150e0f0a%2112000050286238666%21affd%21%21%21%211%210%21",
+      "affiliateUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mtwYgalFHzyyoRrSE9ztgacaE1HkoPYyl9doilB2u3uVvwovW4SfAUAI2gxlp8OH7ZUYCEyhA1LdWp1Txu8M1sADrGBpR5RRbTt1FaItAQfzKTmvvmOv2ybBTy7pd6kl24Xsu1FrdglLmSfzBsfPOh7ACLorX6NJCTA9CwuPolQxRkQNfQuoAl74RBUAw2cnn3wxPYac4liFKPY29LGaOB4uYnRefvepy5n8UFaqUobSPztAmrKrif2JtK8rRt5HrV3PP3bcLfoozSrAJYV5JfkOBOCDawMH0zhFcwNF8l5SjrA34v2fogrtYtcXE9iK9jYu6lUwoGmtVD8RmfzvbCfzdsgfy1xLmZQNJdAAPuCjDAK82RQ5aNY2VKesFUipVA77uY5VfpRUNc2HKjlQM8GOH2ppMWo16tR5Im1g9hB8ZHyOELhZdij8biV6ehG5XTgHffEIbqzP0bY4wrgyK2iTsq3FTpAEUL9dFyDrtHw38K88nEXUYT9SQfJQT1DEY5k0ZcIgTPe9yffF2LgwhdfSjp4BRfPR4NoNHujzlWRBycrbcvzizHFAKUVxdHRdL6Bs4MekBeKiEq7Wp4rVRRjAPc4RHTegV65AHXyAMvsOaUni5eiho6OdkVtmsN2A4ZSZMB52UU83SyqmSQJeBzDGegc72v72XzXKuavmcwPhWC4coBEGsVs1aUY0FSnFXatJDggGEpb7o",
+      "veredicto": "Producto en tendencia esta semana en AliExpress (35 ventas recientes, valoración 4.9/5). Añadido automáticamente por el radar de novedades — veredicto de taller pendiente de revisión.",
+      "pros": [
+        "35 ventas recientes",
+        "Valoración 4.9/5"
+      ],
+      "contras": [
+        "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
+      ],
+      "tendencia": true,
+      "tendenciaDesde": "2026-11-29T17:03:07.541Z",
       "origen": "radar-auto"
     }
   ]
