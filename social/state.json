@@ -42,15 +42,14 @@
     "1-7-uds-6mm-1-4-pulgadas-vastago-unico-doble-flauta-broca-re"
   ],
   "ultimo": {
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-02",
     "modo": "consejo",
     "productoId": null,
-    "tipId": "sargentos-nunca-sobran",
-    "urlFicha": "https://danielorballo.github.io/tienda-taller/guias/kit-basico-taller-100-euros.html",
-    "dir": "social/out/2026-11-30"
+    "tipId": "sierra-japonesa-tirar",
+    "urlFicha": "https://danielorballo.github.io/tienda-taller/guias/como-elegir-sierra-japonesa.html",
+    "dir": "social/out/2026-12-02"
   },
   "tipsRecientes": [
-    "piedra-plana",
     "linea-cuchillo",
     "afilado-barato",
     "medir-dos-veces",
@@ -99,6 +98,7 @@
     "linea-cuchillo",
     "afilado-barato",
     "medir-dos-veces",
-    "sargentos-nunca-sobran"
+    "sargentos-nunca-sobran",
+    "sierra-japonesa-tirar"
   ]
 }
