@@ -43,15 +43,14 @@
     "allsome-plantilla-de-mortaja-para-carpinteria-localizador-de"
   ],
   "ultimo": {
-    "fecha": "2026-12-04",
-    "modo": "producto",
-    "productoId": "allsome-plantilla-de-mortaja-para-carpinteria-localizador-de",
-    "tipId": null,
-    "urlFicha": "https://danielorballo.github.io/tienda-taller/producto/allsome-plantilla-de-mortaja-para-carpinteria-localizador-de.html",
-    "dir": "social/out/2026-12-04"
+    "fecha": "2026-12-05",
+    "modo": "consejo",
+    "productoId": null,
+    "tipId": "grano-madera",
+    "urlFicha": "https://danielorballo.github.io/tienda-taller",
+    "dir": "social/out/2026-12-05"
   },
   "tipsRecientes": [
-    "afilado-barato",
     "medir-dos-veces",
     "sargentos-nunca-sobran",
     "sierra-japonesa-tirar",
@@ -100,6 +99,7 @@
     "medir-dos-veces",
     "sargentos-nunca-sobran",
     "sierra-japonesa-tirar",
-    "escuadra-comprobar"
+    "escuadra-comprobar",
+    "grano-madera"
   ]
 }
