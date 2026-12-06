@@ -4294,7 +4294,7 @@
       "contras": [
         "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
       ],
-      "tendencia": true,
+      "tendencia": false,
       "tendenciaDesde": "2026-11-22T16:30:05.360Z",
       "origen": "radar-auto"
     },
@@ -4595,6 +4595,29 @@
       ],
       "tendencia": true,
       "tendenciaDesde": "2026-12-05T17:21:32.518Z",
+      "origen": "radar-auto"
+    },
+    {
+      "id": "calibrador-de-trazado-para-trabajos-de-carpinteria-con-guia-",
+      "categoria": "medicion",
+      "titulo": "Calibrador de trazado para trabajos de carpintería, con guía lineal, localizador de altura de 1/2 y herramienta para encontrar el centro, ideal para carpinteros y proyectos de bricolaje.",
+      "precio": "31.79 €",
+      "precioAntes": "",
+      "valoracion": 5,
+      "ventas": 34,
+      "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Scb5ae4a06b184fb48843e75d535785c5K.jpeg",
+      "urlProducto": "https://es.aliexpress.com/item/1005013146431337.html?pdp_npi=6%40dis%21EUR%2131.79%2131.79%21%21%21223.72%21223.72%21%400b8ded7b17965775878496337e1041%2112000060361017428%21affd%21%21%21%211%210%21",
+      "affiliateUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FCviCIJ4FgIrUSXZG9ZnW6j5C0hfL8mSG8qAivuCblyMNsI2QiWoHfRkI9pBXFzGKCuVPeAMvZkFsLenner2K2VgzvO8XZpXgBw7z7BFmVf1vc8CZatuW0vvdtVfSv80zdvjoRJxSvBGkZsXrOeIchGNIfM9O0ESkfIU9wY1KKLEJb8lMfKW4jCCMkdUKI8lZ3iAZZhdcYvlFWZDSNUAG1A0gjL9zP9qTE8RkDRijLPdORWTcOZkS63sAQlrdEIeWQ68thqMxnewyRZwafZWagBQP4nANCJ50WsVKuOVq0e0nNAc04fj7WJ3BDltMFGYtEPdilWivz6ux29cWqW1kNrgoRpQ0T0mz4ICZvNc4SfyvevIG54rnrGo0mQhzKiUX084g3LftsQBRjBudgSYrECyuK5UIMeqkW15cxJdrENa8nnTYV5GEPMOFCWRzIa1j2NexZNjCRSPHTR3qrf21AI0X9fMoyFoxSMyTmhAC4wWONmDovX5GfjeW0Uu6brNm8Pvhw56gcvQV3W8w0dx00dCcp2bINhZa0JsAeoBD1PPJ2gTrXSWABa2zuAq5rlv3UPThhvSN7oizz7kqTx494ckvlyhln1ZJO8LyfLR8WRmdAiHWdfLExZCQEzznPyloMOuYBap0lquQUFdFmtjenHWwKzRmOKBdZZ5JIw9LeQYvVqSGnxJYtfQC2d2F3QHRpIkmeg4fFq4c",
+      "veredicto": "Producto en tendencia esta semana en AliExpress (34 ventas recientes, valoración 5.0/5). Añadido automáticamente por el radar de novedades — veredicto de taller pendiente de revisión.",
+      "pros": [
+        "34 ventas recientes",
+        "Valoración 5.0/5"
+      ],
+      "contras": [
+        "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
+      ],
+      "tendencia": true,
+      "tendenciaDesde": "2026-12-06T17:19:49.351Z",
       "origen": "radar-auto"
     }
   ]
