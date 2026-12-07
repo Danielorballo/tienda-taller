@@ -4317,7 +4317,7 @@
       "contras": [
         "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
       ],
-      "tendencia": true,
+      "tendencia": false,
       "tendenciaDesde": "2026-11-23T20:25:33.431Z",
       "origen": "radar-auto"
     },
