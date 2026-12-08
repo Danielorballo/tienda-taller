@@ -40,15 +40,16 @@
     "portabrocas-de-6mm-6-35mm-y-8mm-maquina-cortadora-de-grabado",
     "ezarc-juego-de-3-hojas-de-sierra-reciprocas-japonesas-de-12-",
     "1-7-uds-6mm-1-4-pulgadas-vastago-unico-doble-flauta-broca-re",
-    "allsome-plantilla-de-mortaja-para-carpinteria-localizador-de"
+    "allsome-plantilla-de-mortaja-para-carpinteria-localizador-de",
+    "estructura-de-ajuste-fino-para-etapa-lineal-de-eje-xy-etapa-"
   ],
   "ultimo": {
-    "fecha": "2026-12-07",
-    "modo": "consejo",
-    "productoId": null,
-    "tipId": "no-compres-maquina",
-    "urlFicha": "https://danielorballo.github.io/tienda-taller/guias/kit-basico-taller-100-euros.html",
-    "dir": "social/out/2026-12-07"
+    "fecha": "2026-12-08",
+    "modo": "producto",
+    "productoId": "estructura-de-ajuste-fino-para-etapa-lineal-de-eje-xy-etapa-",
+    "tipId": null,
+    "urlFicha": "https://danielorballo.github.io/tienda-taller/producto/estructura-de-ajuste-fino-para-etapa-lineal-de-eje-xy-etapa-.html",
+    "dir": "social/out/2026-12-08"
   },
   "tipsRecientes": [
     "sierra-japonesa-tirar",
