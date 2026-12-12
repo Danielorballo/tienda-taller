@@ -4363,7 +4363,7 @@
       "contras": [
         "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
       ],
-      "tendencia": true,
+      "tendencia": false,
       "tendenciaDesde": "2026-11-27T18:20:08.836Z",
       "origen": "radar-auto"
     },
@@ -4386,7 +4386,7 @@
       "contras": [
         "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
       ],
-      "tendencia": true,
+      "tendencia": false,
       "tendenciaDesde": "2026-11-27T18:20:08.836Z",
       "origen": "radar-auto"
     },
@@ -4409,7 +4409,7 @@
       "contras": [
         "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
       ],
-      "tendencia": true,
+      "tendencia": false,
       "tendenciaDesde": "2026-11-27T18:20:08.836Z",
       "origen": "radar-auto"
     },
@@ -4733,6 +4733,75 @@
       ],
       "tendencia": true,
       "tendenciaDesde": "2026-12-11T01:45:30.923Z",
+      "origen": "radar-auto"
+    },
+    {
+      "id": "afilador-de-patines-de-hielo-pro-afilador-manual-para-hockey",
+      "categoria": "corte",
+      "titulo": "Afilador de Patines de Hielo PRO, Afilador Manual para Hockey sobre Hielo, Accesorio de Hockey, Piedra de Afilado para Patines de Patinaje Artístico, Cabezal de Repuesto",
+      "precio": "10.19 €",
+      "precioAntes": "11.19 €",
+      "valoracion": 4.9,
+      "ventas": 38,
+      "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S83939c959143421f98f03831f2fabaadS.jpg",
+      "urlProducto": "https://es.aliexpress.com/item/1005010450403968.html?pdp_npi=6%40dis%21EUR%2111.19%2110.19%21%21%2178.67%2171.66%21%402140d33617970398183998195e0df7%2112000052452101844%21affd%21%21%21%211%210%21",
+      "affiliateUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mrPFJ5vcnRh7i4uxND2wCRH4xkRU1eZMtPkNrdjANqW4b8m2mlDQ6GBxKhsBB1ZR17zHclwoxkMVBwOGSWkKo92PJPr4VWVd3iJP955441cGOD9mbAkPW5SC2sjfZTrmv1HLT8ghBDIEiAjkNZlbAf1X58H1Snz24MW0afTXb6HNto5SM1LaNTWNzUl6kVw9peVIN9sb5sBPReYQcz3ZB8ggADdvvTwpJK1MGfKarObBgXCDOMmolkUkV3G0PN3gr2ytw6zRdnk9VuMtVzoqVM9GanC2QwjLyMFB2QAwhEGomNsHrSW5WInpeMomX2E18kOiLH0NeGoPQqL7R2EWi4uqCKIR2KnNvEWX0jWA3xMnptzgL7X5nBdes2Bhdhtuk2JRtAPKgMCvCmpftQAakxDlDXQRj9V4ZdaOCJqTuYZBjveGid8D1PGtowjuVMZIydoyAaC4pnbJjK1PL03ShNfmxz0MQcRVPWkHu8uoPu8S51QtRZ1AJQVbquUM0K41rVHexYhixXQzDSVSuyWL8wt3zSzUNLn4UC74e6Kt8GdhDq48xfx0eZ96TjfS0Ysj73zymfCcmo1FX353DhT6lEgmvK9I1COfItuOdEJY8haOT4obCuxKK0jOvto0vi5MHHPP8rOtXWRy4gGemUr6e386bxCg5zBd9L7kAIMsh9PugIGvemfSPyLs3w8tbVsbyeVdbmEgspQy9",
+      "veredicto": "Producto en tendencia esta semana en AliExpress (38 ventas recientes, valoración 4.9/5). Añadido automáticamente por el radar de novedades — veredicto de taller pendiente de revisión.",
+      "pros": [
+        "38 ventas recientes",
+        "Valoración 4.9/5"
+      ],
+      "contras": [
+        "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
+      ],
+      "tendencia": true,
+      "tendenciaDesde": "2026-12-12T01:43:39.588Z",
+      "origen": "radar-auto"
+    },
+    {
+      "id": "kit-de-afilador-de-cuchillos-con-ruedas-mejorado-ajustable-1",
+      "categoria": "corte",
+      "titulo": "Kit de afilador de cuchillos con ruedas mejorado – Ajustable 10 – 40 ° , Piedras de diamante extraíbles (320 # , 800 # , 2000 # )",
+      "precio": "37.39 €",
+      "precioAntes": "40.64 €",
+      "valoracion": 4.6,
+      "ventas": 35,
+      "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Sb27accd0be264a3fb1b1575c78b63ad39.jpg",
+      "urlProducto": "https://es.aliexpress.com/item/1005008257601247.html?pdp_npi=6%40dis%21EUR%2140.64%2137.39%21%21%2142.79%2139.37%21%402140d33617970398183998195e0df7%2112000044393279343%21affd%21%21%21%211%210%21",
+      "affiliateUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k78F6LKXUSXZP07SvSebMMyh4bx6Kv3mimxuLPtKcT6FVbC9fLUMN2NTn6vdNsOEryp1d7g7qWUZAwdka5MCXiBcojEsD25i8Khm4GipGQUG8LyMqFUxplQ7ujsnsqgSN8w4uWMAiUuQS1pAEYowVv5Yux8rPYH8zm0L3nhADpksBn2OB52bcE0oBki369XVbUij0a2Jqc1HnHQNfurGKWeJKDLdIXFy1rh6O2jZ7hPaSpX52S6G94wF5qglMr8p4U7AbURM7DmmDH57jtJXQSu2XoPATE4BbwG3uTq9nEMHyWIhunDaDi7tICpYAa8dED8Z1xznugmrxch0n2pGL1wsC3TSfFZfRp5cU0BhylhAJxNReK4izI9myZ1wiaTT9oIkKEtJRsUggzLFGCwY9OzAY0EYdpkzapz6fxl3NgCLBNd3JVkut2cuj5N49PXWIWQs8ZBVU7NX3drjfpDQmcfcF1qliSbeJVu6sSjh0T6lx2vNpViDPKlfBdZKcsMrBBngn7IXsFzjSNVA0SahPs5UaZOlkyru2vBi3cUHKxkilp6jqeHRFDsMgfnDJXWDccM6hzLigpQ26cZlY7eftNr0OA2R2WfJ6pYYuAs3xzhbXFKsWNAb1t4qceVC1Z3XqHZWFla6bVgKL5rg5d7tjmiYEPiYsRvKEJcab9sHqGk3jRENPRaIkr6Vd4osabwhDoUt6qSrqshDk",
+      "veredicto": "Producto en tendencia esta semana en AliExpress (35 ventas recientes, valoración 4.6/5). Añadido automáticamente por el radar de novedades — veredicto de taller pendiente de revisión.",
+      "pros": [
+        "35 ventas recientes",
+        "Valoración 4.6/5"
+      ],
+      "contras": [
+        "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
+      ],
+      "tendencia": true,
+      "tendenciaDesde": "2026-12-12T01:43:39.588Z",
+      "origen": "radar-auto"
+    },
+    {
+      "id": "disco-de-afilado-de-diamante-piedra-de-amolar-pcd-afilador-d",
+      "categoria": "corte",
+      "titulo": "Disco de afilado de diamante, piedra de amolar PCD, afilador de hojas de sierra de carburo de tungsteno, herramienta de afilado de fresas de ángulo superior, amoladora de herramientas.",
+      "precio": "36.39 €",
+      "precioAntes": "47.26 €",
+      "valoracion": 5,
+      "ventas": 34,
+      "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/H12b7df2c5c084af6b0c0b40f8853c717U.png",
+      "urlProducto": "https://es.aliexpress.com/item/1005003236506096.html?pdp_npi=6%40dis%21EUR%2147.26%2136.39%21%21%2149.76%2138.31%21%402140d33617970398183998195e0df7%2112000057714547724%21affd%21%21%21%211%210%21",
+      "affiliateUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kN48k1BnDq1UiRbZmbkTLI7Grv99IMLMwJFJPBOwFDyRiFNAHZuhK6ejDoOrEnKYo4ZHLSQCeMnaQ8iZniTJwIgHwKqiTgEtcQWWUoSc3S4QbsIqub2KwPvwi0jHX46x4BwVkN5fTSgErtzq6D4gfrmT5LgBxDN6EjeV9hvHLbGqzk7CQp2RJgYaaSuxDoE3LSWk42C4VVQBPWnAsm1gay0Dtua7t4Ikg813D2leQJKXsAwgDEu3hyhn6SHCQL77fwJHx58LEoElHWR79zxf2WifJS0RvCdCWK6O0mRpl3EEmCoum8Hi6ISFII95JP23UPO5Z5AVocz2DC2SdVthMCljhRqdczPqjB15F5TAsrMjoZT4ilgvlDE52alehLvBIi0QdnS2otYSbSGCM9cm9dRSoQyY3sG5DJt3G1woaIT5Uz7PBUCoeQF2HQdM6WOs6TwUBNoV5YaL6TSZjEoERiEYqpH3GW7xE881kxEPJpf23qcZ2yXEiN9B30nIZ76m8nLuHZL8qLTYSs6QloaMJc1F3WLUppUoR6hJ17MitjC30KeZPHsU535HKdWNwlPUUv7zU48EnYCe4kUkpuNOIJCizFevRpuxBAzlhozWsnLmZpIOuZoJQoGdi268iQtG5Ztj5YpGnk8TklgpYW6LeYYFIhZvac3DMEANZ0Z48h6pUefUP1f39AYnYgoMxEE2Appak3PaBPaGW",
+      "veredicto": "Producto en tendencia esta semana en AliExpress (34 ventas recientes, valoración 5.0/5). Añadido automáticamente por el radar de novedades — veredicto de taller pendiente de revisión.",
+      "pros": [
+        "34 ventas recientes",
+        "Valoración 5.0/5"
+      ],
+      "contras": [
+        "Añadido por el radar automático: revisar calidad antes de recomendarlo en guías"
+      ],
+      "tendencia": true,
+      "tendenciaDesde": "2026-12-12T01:43:39.588Z",
       "origen": "radar-auto"
     }
   ]
