@@ -45,15 +45,14 @@
     "juego-de-afiladores-de-cuchillas-para-herramientas-multifunc"
   ],
   "ultimo": {
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-13",
     "modo": "consejo",
     "productoId": null,
-    "tipId": "cera-tornillos",
+    "tipId": "luz-rasante",
     "urlFicha": "https://danielorballo.github.io/tienda-taller",
-    "dir": "social/out/2026-12-12"
+    "dir": "social/out/2026-12-13"
   },
   "tipsRecientes": [
-    "grano-madera",
     "cola-menos-es-mas",
     "no-compres-maquina",
     "banco-altura",
@@ -102,6 +101,7 @@
     "cola-menos-es-mas",
     "no-compres-maquina",
     "banco-altura",
-    "cera-tornillos"
+    "cera-tornillos",
+    "luz-rasante"
   ]
 }
