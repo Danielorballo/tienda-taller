@@ -48,12 +48,11 @@
     "fecha": "2026-12-13",
     "modo": "consejo",
     "productoId": null,
-    "tipId": "luz-rasante",
-    "urlFicha": "https://danielorballo.github.io/tienda-taller",
+    "tipId": "primera-pasada-sierra",
+    "urlFicha": "https://danielorballo.github.io/tienda-taller/guias/como-elegir-sierra-japonesa.html",
     "dir": "social/out/2026-12-13"
   },
   "tipsRecientes": [
-    "cola-menos-es-mas",
     "no-compres-maquina",
     "banco-altura",
     "cera-tornillos",
@@ -102,6 +101,7 @@
     "no-compres-maquina",
     "banco-altura",
     "cera-tornillos",
-    "luz-rasante"
+    "luz-rasante",
+    "primera-pasada-sierra"
   ]
 }
