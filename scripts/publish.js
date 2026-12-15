@@ -101,10 +101,20 @@ async function publicarInstagram() {
   console.log(pub.status === 200 ? '✅ Instagram: publicado.' : `❌ Instagram: ${pub.status} ${pub.body.slice(0, 300)}`);
 }
 
+// 15-dic-2026: antes la acción salía «success» aunque fallaran TODAS las redes (tokens de Meta caducados
+// desde el 6-sep y X sin créditos: 3 meses sin publicar sin que nadie se enterara). Ahora, si ninguna red
+// publica, la acción termina en ERROR (GitHub avisa por correo).
+let ok = 0, fallos = 0;
+for (const m of ['log', 'error']) {
+  const orig = console[m].bind(console);
+  console[m] = (...a) => { const s = String(a[0] ?? ''); if (s.startsWith('✅')) ok++; if (s.startsWith('❌')) fallos++; orig(...a); };
+}
+
 (async () => {
   console.log(`📣 Publicando pack del ${state.ultimo.fecha} — producto ${state.ultimo.productoId}`);
   await publicarX().catch(e => console.error('❌ X:', e.message));
   await publicarFacebook().catch(e => console.error('❌ Facebook:', e.message));
   await publicarInstagram().catch(e => console.error('❌ Instagram:', e.message));
   console.log('📦 TikTok y YouTube: pack listo en ' + state.ultimo.dir + ' (guion + caption + tarjeta vertical). Subida manual hasta aprobar sus APIs.');
+  if (fallos && !ok) { console.error(`🚨 Ninguna red ha publicado (${fallos} fallos): revisar tokens/créditos.`); process.exitCode = 1; }
 })();
