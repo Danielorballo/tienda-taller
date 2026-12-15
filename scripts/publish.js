@@ -73,6 +73,11 @@ async function publicarFacebook() {
 }
 
 // ---------- Instagram (API de Instagram con login de Instagram; imagen en URL pública) ----------
+// 15-dic-2026: Instagram pasa a la API de Facebook (graph.facebook.com) con el token de un usuario del
+// sistema del Business Manager, que no caduca. Con «Instagram Login» (graph.instagram.com) el token caduca
+// a los 60 días: así se quedó muerto el 6-sep. IG_USER_ID = instagram_business_account de la página.
+const IG_API = (process.env.IG_API_BASE || 'https://graph.facebook.com/v21.0').replace(/\/$/, '');
+
 async function publicarInstagram() {
   const { IG_USER_ID: id, IG_ACCESS_TOKEN: token, SOCIAL_IMAGE_BASE: base } = process.env;
   if (!id || !token) return console.log('⏭️ Instagram: sin credenciales (IG_USER_ID/IG_ACCESS_TOKEN). Saltada.');
@@ -80,7 +85,7 @@ async function publicarInstagram() {
   if (!fs.existsSync(path.join(OUT, imagen))) return console.log('⏭️ Instagram: no hay imagen del día.');
   if (!base) return console.log('⏭️ Instagram: falta SOCIAL_IMAGE_BASE (URL pública base del repo para servir el PNG).');
   const imageUrl = `${base.replace(/\/$/, '')}/${state.ultimo.dir}/${imagen}`;
-  const crear = await pedir(`https://graph.instagram.com/v23.0/${id}/media`, {
+  const crear = await pedir(`${IG_API}/${id}/media`, {
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({ image_url: imageUrl, caption: leer('instagram'), access_token: token }).toString(),
   });
@@ -88,13 +93,13 @@ async function publicarInstagram() {
   if (!creationId) return console.log(`❌ Instagram (contenedor): ${crear.status} ${crear.body.slice(0, 300)}`);
   // esperar a que el contenedor procese la imagen (hasta ~60s)
   for (let i = 0; i < 12; i++) {
-    const st = await pedir(`https://graph.instagram.com/v23.0/${creationId}?fields=status_code&access_token=${encodeURIComponent(token)}`, { method: 'GET' });
+    const st = await pedir(`${IG_API}/${creationId}?fields=status_code&access_token=${encodeURIComponent(token)}`, { method: 'GET' });
     const status = JSON.parse(st.body || '{}').status_code;
     if (status === 'FINISHED') break;
     if (status === 'ERROR') return console.log(`❌ Instagram: el contenedor falló al procesar la imagen: ${st.body.slice(0, 200)}`);
     await new Promise(r => setTimeout(r, 5000));
   }
-  const pub = await pedir(`https://graph.instagram.com/v23.0/${id}/media_publish`, {
+  const pub = await pedir(`${IG_API}/${id}/media_publish`, {
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({ creation_id: creationId, access_token: token }).toString(),
   });
