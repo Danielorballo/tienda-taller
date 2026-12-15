@@ -112,7 +112,8 @@ for (const m of ['log', 'error']) {
 
 (async () => {
   console.log(`📣 Publicando pack del ${state.ultimo.fecha} — producto ${state.ultimo.productoId}`);
-  await publicarX().catch(e => console.error('❌ X:', e.message));
+  // X retirado el 15-dic-2026 (decisión de Daniel): sin créditos y poco valor para la tienda; volver a probar
+  // un mes con 10 $ cuando las métricas de IG/FB digan que las fichas reciben visitas.
   await publicarFacebook().catch(e => console.error('❌ Facebook:', e.message));
   await publicarInstagram().catch(e => console.error('❌ Instagram:', e.message));
   console.log('📦 TikTok y YouTube: pack listo en ' + state.ultimo.dir + ' (guion + caption + tarjeta vertical). Subida manual hasta aprobar sus APIs.');
