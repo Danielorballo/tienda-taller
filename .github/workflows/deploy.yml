@@ -27,6 +27,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Precios al día (API oficial; si falla, se publica igual)
+        env:
+          ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+          ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+        run: node scripts/refrescar.js
       - name: Generar sitio
         run: node scripts/build.js
       - uses: actions/configure-pages@v6
