@@ -1,0 +1,23 @@
+name: Análisis de mercado
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mercado:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Consultar AliExpress (API oficial de afiliados)
+        env:
+          ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+          ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+        run: node scripts/mercado.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mercado
+          path: data/mercado/ultimo.json
