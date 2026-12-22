@@ -8,9 +8,14 @@ const num = v => parseFloat(String(v ?? '').replace('%', '')) || 0;
   if (!K || !S) return console.log('Sin credenciales: se publica con los datos guardados');
   const ids = D.productos.map(p => p.ali).filter(Boolean), V = new Map();
   for (let i = 0; i < ids.length; i += 20) {
-    const p = { method: 'aliexpress.affiliate.productdetail.get', app_key: K, sign_method: 'md5', timestamp: new Date(Date.now() + 288e5).toISOString().replace('T', ' ').slice(0, 19), format: 'json', v: '2.0', product_ids: ids.slice(i, i + 20).join(','), target_currency: 'EUR', target_language: 'ES', tracking_id: T, country: 'ES' };
+    let r;
+    for (let n = 0; n < 5; n++) {               // la API corta si se pregunta muy seguido: esperar y repetir
+      await new Promise(z => setTimeout(z, 1500 + n * 2500));
+      const p = { method: 'aliexpress.affiliate.productdetail.get', app_key: K, sign_method: 'md5', timestamp: new Date(Date.now() + 288e5).toISOString().replace('T', ' ').slice(0, 19), format: 'json', v: '2.0', product_ids: ids.slice(i, i + 20).join(','), target_currency: 'EUR', target_language: 'ES', tracking_id: T, country: 'ES' };
     p.sign = crypto.createHash('md5').update(S + Object.keys(p).sort().map(k => k + p[k]).join('') + S, 'utf8').digest('hex').toUpperCase();
-    const r = await (await fetch('https://api-sg.aliexpress.com/sync', { method: 'POST', body: new URLSearchParams(p), signal: AbortSignal.timeout(20000) })).json();
+    r = await (await fetch('https://api-sg.aliexpress.com/sync', { method: 'POST', body: new URLSearchParams(p), signal: AbortSignal.timeout(20000) })).json();
+      if (r.error_response?.code !== 'ApiCallLimit') break;
+    }
     if (r.error_response) throw new Error('API ' + r.error_response.code);
     for (const x of r.aliexpress_affiliate_productdetail_get_response?.resp_result?.result?.products?.product || []) V.set(String(x.product_id), x);
   }
