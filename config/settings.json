@@ -3,8 +3,8 @@
 
   "tienda": {
     "nombre": "El Rincón del Taller",
-    "eslogan": "Herramientas probadas por un carpintero, no por un algoritmo",
-    "descripcion": "Selección honesta de herramientas de carpintería y taller de AliExpress, elegidas y explicadas por un carpintero con 16 años de oficio.",
+    "eslogan": "Herramientas de taller elegidas con datos y con oficio",
+    "descripcion": "Selección corta de herramientas de carpintería y taller de AliExpress, con lo bueno y lo malo de cada una.",
     "url": "https://danielorballo.github.io/tienda-taller",
     "idioma": "es"
   },

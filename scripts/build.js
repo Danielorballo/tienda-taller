@@ -30,12 +30,12 @@ const estrellas = v => {
   const llenas = Math.round(v);
   return `<span class="stars" title="${v}/5">${'★'.repeat(llenas)}${'☆'.repeat(5 - llenas)} <b>${String(v).replace('.', ',')}</b></span>`;
 };
-const ventasTxt = p => p.ventas ? `<span class="ventas">🛒 ${p.ventas.toLocaleString('es-ES')}+ vendidos</span>` : '';
+const ventasTxt = p => p.ventas ? `<span class="ventas">🛒 ${p.ventas.toLocaleString('es-ES')} ventas recientes en AliExpress</span>` : '';
 
-// Chollo de la semana: rota determinísticamente por semana ISO entre los que tienen descuento
+// Herramienta de la semana: rota determinísticamente por semana ISO entre los que tienen descuento
 const semana = Math.floor(Date.now() / (7 * 864e5));
 const conDescuento = publicados.filter(p => descuento(p) > 0);
-const chollo = conDescuento.length ? conDescuento[semana % conDescuento.length] : publicados[0];
+const chollo = publicados.length ? publicados[semana % publicados.length] : undefined;
 
 // ---------- ilustraciones SVG por categoría (hasta que haya foto real) ----------
 const SVG_DEFS = {
@@ -182,7 +182,7 @@ ${bloquesSchema}
 <style>${CSS}</style>
 </head>
 <body>
-<div class="promo-bar">⚡ Chollo de la semana: ${esc(chollo?.titulo || 'próximamente')}${chollo && descuento(chollo) ? ` — ${descuento(chollo)}% de descuento` : ''} · <a href="${prefix}producto/${chollo?.id}.html">verlo →</a></div>
+<div class="promo-bar">⚡ Herramienta de la semana: ${esc(chollo?.titulo || 'próximamente')}${chollo && descuento(chollo) ? ` — ${descuento(chollo)}% de descuento` : ''} · <a href="${prefix}producto/${chollo?.id}.html">verlo →</a></div>
 ${cabecera}
 <nav><a href="${prefix}index.html">Inicio</a>${data.categorias.map(c => `<a href="${prefix}categoria/${c.id}.html">${esc(c.nombre)}</a>`).join('')}<a href="${prefix}guias.html">Guías</a></nav>
 <main>
@@ -248,24 +248,24 @@ const dtoChollo = chollo ? descuento(chollo) : 0;
 
 const bloqueChollo = chollo ? `
 <div class="chollo">
-  <span class="cinta">⚡ CHOLLO DE LA SEMANA</span>
+  <span class="cinta">🧰 HERRAMIENTA DE LA SEMANA</span>
   <div>${mediaDe(chollo, 260)}</div>
   <div>
     <h3>${esc(chollo.titulo)}</h3>
     <div class="social-row">${estrellas(chollo.valoracion)}${ventasTxt(chollo)}</div>
     <div class="precio-linea"><span class="precio">${esc(chollo.precio)}</span>${chollo.precioAntes ? `<span class="precio-antes">${esc(chollo.precioAntes)}</span>` : ''}${dtoChollo ? `<span class="dto">-${dtoChollo}%</span>` : ''}</div>
     <p>${esc(chollo.veredicto)}</p>
-    <a class="btn" href="${esc(linkDe(chollo))}" rel="nofollow sponsored noopener" target="_blank">Ver la oferta en AliExpress →</a>
+    <a class="btn" href="${esc(linkDe(chollo))}" rel="nofollow sponsored noopener" target="_blank">Ver en AliExpress →</a>
     <a class="btn secundario" href="producto/${chollo.id}.html">Pros y contras completos</a>
   </div>
 </div>` : '';
 
 const bloqueConfianza = `
 <div class="confianza">
-  <div><b>🪵 16 años de oficio</b>Cada producto lo elige un carpintero profesional, no un algoritmo</div>
-  <div><b>✘ Contras a la cara</b>Publicamos lo malo de cada herramienta, no solo lo bueno</div>
-  <div><b>🛡️ Compra protegida</b>Pagas en AliExpress con su garantía de devolución</div>
-  <div><b>🔥 Radar de chollos</b>Buscamos ofertas y novedades del nicho cada día</div>
+  <div><b>📊 Elegidas con datos</b>Comparamos miles de herramientas por ventas, valoración y utilidad en el taller</div>
+  <div><b>✘ Contras a la cara</b>También te decimos para qué no sirve cada herramienta</div>
+  <div><b>🛡️ Compra protegida</b>Pagas en AliExpress, con su protección al comprador; mira las condiciones de cada artículo</div>
+  <div><b>🔎 Sin trampas</b>No hemos probado estas unidades: las fichas salen de los datos del vendedor y de criterio de taller</div>
 </div>`;
 
 const bloqueHistoria = `
@@ -273,7 +273,7 @@ const bloqueHistoria = `
   <div class="icono">🪚</div>
   <div>
     <h3>¿Quién elige estas herramientas?</h3>
-    <p>Dieciséis años viviendo de la carpintería artesanal, sin máquinas: encajes a mano, precisión de décima y muchas herramientas compradas — algunas excelentes y otras directamente al cajón de la vergüenza. Esta tienda existe para que tú no pagues ese aprendizaje: aquí solo entra lo que pondría en mi propio banco de trabajo, con sus defectos contados antes de que compres.</p>
+    <p>Un carpintero que empezó en la carpintería artesanal con 16 años, haciendo los encajes a mano. Las herramientas se escogen con datos de ventas y valoraciones y con criterio de oficio, y cada ficha cuenta también sus límites. No hemos probado estas unidades: si algún día probamos una, lo diremos en su ficha.</p>
   </div>
 </div>`;
 
@@ -300,7 +300,7 @@ fs.writeFileSync(path.join(DIST, 'index.html'), page('Inicio',
    ${bloqueGuias}
    <h2 class="seccion">Explora por categoría</h2><div class="cats">${data.categorias.map(c => catTile(c)).join('')}</div>`,
   { ruta: 'index.html', hero: heroPortada,
-    tituloSEO: 'Herramientas de carpintería probadas por un carpintero | El Rincón del Taller',
+    tituloSEO: 'Herramientas de carpintería elegidas con criterio de taller | El Rincón del Taller',
     schema: [
       { '@context': 'https://schema.org', '@type': 'Organization', name: cfg.tienda.nombre, url: cfg.tienda.url, logo: `${cfg.tienda.url}/assets/hero-taller.png`, description: cfg.tienda.descripcion, founder: { '@type': 'Person', name: cfg.titular.nombre } },
       { '@context': 'https://schema.org', '@type': 'WebSite', name: cfg.tienda.nombre, url: cfg.tienda.url, inLanguage: 'es-ES' },
@@ -309,7 +309,7 @@ fs.writeFileSync(path.join(DIST, 'index.html'), page('Inicio',
 // Categorías
 for (const c of data.categorias) {
   const prods = publicados.filter(p => p.categoria === c.id).map(p => cardProducto(p, '../')).join('');
-  const metaCat = `${c.descripcion}. Selección honesta de un carpintero con 16 años de oficio: pros y contras de cada herramienta antes de que compres.`;
+  const metaCat = `${c.descripcion}. Selección corta de herramientas, con lo bueno y lo malo de cada una antes de que compres.`;
   const imgCat = catFoto[c.id] ? `${cfg.tienda.url}/assets/cat/${c.id}.png` : '';
   fs.writeFileSync(path.join(DIST, 'categoria', `${c.id}.html`), page(c.nombre,
     `<p class="lead">${esc(c.descripcion)}</p><div class="grid">${prods || '<p>Pronto añadiremos herramientas en esta categoría.</p>'}</div>`,
@@ -338,7 +338,7 @@ for (const p of publicados) {
     </div>`,
     { descripcion: p.veredicto.slice(0, 155), ruta: `producto/${p.id}.html`, h1: p.titulo, imagen: p.imagen || '',
       schema: [
-        { '@context': 'https://schema.org', '@type': 'Product', name: p.titulo, description: p.veredicto.slice(0, 300), ...(p.imagen ? { image: p.imagen } : {}), ...(p.valoracion ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: p.valoracion, reviewCount: p.ventas || 1 } } : {}), offers: { '@type': 'Offer', price: num(p.precio), priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: linkDe(p) } },
+        { '@context': 'https://schema.org', '@type': 'Product', name: p.titulo, description: p.veredicto.slice(0, 300), ...(p.imagen ? { image: p.imagen } : {}), offers: { '@type': 'Offer', price: num(p.precio), priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: linkDe(p) } },
         { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${cfg.tienda.url}/index.html` },
           ...(catP ? [{ '@type': 'ListItem', position: 2, name: catP.nombre, item: `${cfg.tienda.url}/categoria/${catP.id}.html` }] : []),
@@ -363,9 +363,9 @@ for (const a of indiceGuias) {
         ] }));
 }
 fs.writeFileSync(path.join(DIST, 'guias.html'), page('Guías del taller',
-  `<p class="lead">Consejos y comparativas de taller escritos por un carpintero con 16 años de oficio, sin postureo: lo que de verdad importa al elegir cada herramienta.</p><div class="grid">${indiceGuias.map(a =>
+  `<p class="lead">Consejos y comparativas de taller escritos por un carpintero de oficio, sin postureo: lo que de verdad importa al elegir cada herramienta.</p><div class="grid">${indiceGuias.map(a =>
     `<div class="card"><h3><a href="guias/${a.slug}.html">${esc(a.titulo)}</a></h3><p>${esc(a.extracto)}…</p><a class="btn secundario" href="guias/${a.slug}.html">Leer guía →</a></div>`).join('') || '<p>Próximamente.</p>'}</div>`,
-  { ruta: 'guias.html', h1: 'Guías del taller', descripcion: 'Guías de compra y consejos de carpintería de un carpintero con 16 años de oficio: sierras japonesas, formones, afilado y kit básico de taller.' }));
+  { ruta: 'guias.html', h1: 'Guías del taller', descripcion: 'Guías de compra y consejos de carpintería de un carpintero de oficio: sierras japonesas, formones, afilado y kit básico de taller.' }));
 
 // Páginas legales (se rellenan con config/settings.json)
 const t = cfg.titular;
@@ -387,7 +387,7 @@ const legales = {
   'afiliados': ['Política de afiliados', `
 <h2>Política de afiliados</h2>
 <p>${esc(cfg.tienda.nombre)} participa en el programa de afiliados de AliExpress (AliExpress Portals). Esto significa que <strong>recibimos una comisión</strong> cuando compras a través de nuestros enlaces, <strong>sin coste adicional para ti</strong>.</p>
-<p>Las opiniones publicadas son propias y se basan en experiencia real de taller. La comisión no condiciona el veredicto: publicamos pros y contras de cada herramienta.</p>
+<p>Las valoraciones son propias y se basan en los datos del vendedor y en criterio de carpintería; no hemos probado estos productos. La comisión no condiciona el veredicto: publicamos pros y contras de cada herramienta.</p>
 <p>Los precios y descuentos mostrados provienen de AliExpress y son orientativos; el precio válido es siempre el que muestre AliExpress en el momento de la compra.</p>`],
 };
 for (const [slug, [titulo, cuerpo]] of Object.entries(legales)) {
@@ -407,4 +407,4 @@ fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
 
 console.log(`✅ Sitio generado en dist/ — ${publicados.length} productos publicados` +
   (PREVIEW ? ' (MODO PREVIEW: enlaces sin afiliado)' : '') +
-  `, ${data.productos.length - publicados.length} pendientes de enlace de afiliado, ${indiceGuias.length} guías. Chollo de la semana: ${chollo ? chollo.titulo : '—'}`);
+  `, ${data.productos.length - publicados.length} pendientes de enlace de afiliado, ${indiceGuias.length} guías. Herramienta de la semana: ${chollo ? chollo.titulo : '—'}`);
