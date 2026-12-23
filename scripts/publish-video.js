@@ -12,10 +12,15 @@ const G = 'https://graph.facebook.com/v21.0', E = process.env;
 async function api(url, opc) { const r = await fetch(url, opc), j = await r.json().catch(() => ({})); if (!r.ok || j.error) throw new Error(`${r.status} ${JSON.stringify(j.error || j).slice(0, 400)}`); return j; }
 const get = (ruta, campos, t) => api(`${G}/${ruta}?fields=${campos}`, { headers: { Authorization: `Bearer ${t}` } });
 const post = (ruta, datos, t) => api(`${G}/${ruta}`, { method: 'POST', headers: { Authorization: `Bearer ${t}` }, body: new URLSearchParams(datos) });
+const cada = (n, f) => f().catch(e => { process.exitCode = 1; console.error(`❌ ${n}: ${e.message}`); });
 async function comprueba() {
+  await cada('Instagram', async () => {
   const ig = await get(E.IG_USER_ID, 'username,website,biography,media_count', E.IG_ACCESS_TOKEN); console.log('Instagram:', ig.username, '· enlace:', ig.website || '(ninguno)', '· publicaciones:', ig.media_count, '· bio:', ig.biography);
   const u = await get(`${E.IG_USER_ID}/media`, 'caption,timestamp,permalink&limit=3', E.IG_ACCESS_TOKEN); for (const m of u.data) console.log('  ', m.timestamp, m.permalink, (m.caption || '').slice(0, 60).replace(/\n/g, ' '));
+  });
+  await cada('Facebook', async () => {
   const fb = await get(E.FB_PAGE_ID, 'name,link,website', E.FB_PAGE_TOKEN); console.log('Facebook:', fb.name, fb.link, '· web:', fb.website || '(ninguna)');
+  });
   console.log('Vídeo:', (V.length / 1e6).toFixed(1), 'MB · texto IG', F.instagram.length, 'caracteres');
 }
 async function instagram() {
@@ -32,5 +37,5 @@ async function facebook() {
 }
 (async () => {
   let mal = 0; const pasos = { comprueba: [comprueba], instagram: [instagram], facebook: [facebook], ambas: [instagram, facebook] }[modo]; if (!pasos) throw new Error('modo no válido');
-  for (const p of pasos) await p().catch(e => { mal++; console.error(`❌ ${p.name}: ${e.message}`); }); process.exitCode = mal ? 1 : 0;
+  for (const p of pasos) await p().catch(e => { mal++; console.error(`❌ ${p.name}: ${e.message}`); }); if (mal) process.exitCode = 1;
 })();
