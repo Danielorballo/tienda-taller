@@ -1,0 +1,17 @@
+name: Datos del vendedor (solo consulta)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - env:
+          ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+          ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+        run: node scripts/datos-vendedor.js
