@@ -1,0 +1,25 @@
+name: Publicar un vídeo aprobado
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: "Nombre del vídeo en social/videos", required: true, type: string }
+      modo: { description: "Qué hacer", required: true, default: comprueba, type: choice, options: [comprueba, instagram, facebook, ambas] }
+permissions:
+  contents: read
+concurrency: { group: video, cancel-in-progress: false }
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - env:
+          ID: ${{ inputs.id }}
+          MODO: ${{ inputs.modo }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: node scripts/publish-video.js "$ID" "$MODO"
