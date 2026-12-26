@@ -404,6 +404,8 @@ fs.writeFileSync(path.join(DIST, 'sitemap.xml'),
   rutas.map(r => `<url><loc>${cfg.tienda.url}/${r}</loc></url>`).join('\n') + '\n</urlset>');
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${cfg.tienda.url}/sitemap.xml\n`);
 fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
+// direcciones antiguas que cambiaron de nombre
+for (const [a, n] of [['sierra-japonesa-de-corte-a-ras-hoja-sk5', 'sierra-japonesa-de-traccion-hoja-sk5']]) fs.writeFileSync(path.join(DIST, 'producto', a + '.html'), `<!doctype html><meta charset="utf-8"><title>Esta ficha ha cambiado de dirección</title><meta name="robots" content="noindex"><link rel="canonical" href="${cfg.tienda.url}/producto/${n}.html"><meta http-equiv="refresh" content="0;url=${n}.html"><a href="${n}.html">Ver la ficha</a>`);
 
 console.log(`✅ Sitio generado en dist/ — ${publicados.length} productos publicados` +
   (PREVIEW ? ' (MODO PREVIEW: enlaces sin afiliado)' : '') +
